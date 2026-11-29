@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GhostRec</string>
+    <string name="disguise_notes">Notes</string>
+    <string name="disguise_calendar">Calendar</string>
+    <string name="disguise_calculator">Calculator</string>
+    <string name="disguise_files">Files</string>
+
+    <string name="tile_front_cam">Front Cam</string>
+    <string name="tile_back_cam">Rear Cam</string>
+    <string name="tile_mic">Audio Link</string>
+
+    <string name="nav_cam">Cam</string>
+    <string name="nav_rec">Rec</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="notif_channel_camera">Background Video Capture</string>
+    <string name="notif_channel_audio">Live Wireless Audio</string>
+    <string name="notif_channel_alerts">Session Alerts</string>
+
+    <string name="dev_name">𝐒𝐑𝟕 𝐌𝐨𝐝𝐬</string>
+    <string name="dev_portfolio_url">https://sr7mods.github.io/about-dev/</string>
+    <string name="dev_repo_url">https://www.github.com/sr7mods/GhostRec</string>
+</resources>
